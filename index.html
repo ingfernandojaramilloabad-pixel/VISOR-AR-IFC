@@ -19,16 +19,19 @@
   <model-viewer 
   src="proyecto.glb" 
   ios-src="proyecto.usdz" 
-  alt="Modelo 3D del proyecto" 
+  alt="Modelo 3D" 
   ar 
-  ar-modes="webxr scene-viewer quick-look" 
-  ar-placement="floor"
+  <!-- Quitamos webxr para usar scene-viewer primero en Android -->
+  ar-modes="scene-viewer quick-look" 
+  
+  <!-- FORZAR AJUSTE DE ESCALA Y PLANO -->
   ar-scale="auto"
+  ar-placement="floor"
+
   camera-controls 
   touch-action="pan-y"
   shadow-intensity="1">
 </model-viewer>
-
 
 </body>
 </html>
